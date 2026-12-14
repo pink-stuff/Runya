@@ -1,0 +1,98 @@
+/* ============================================================
+   Runya signature SweetAlert card for the Admin portal.
+   Copied from Runner/assets/css/runya.css (".runya-alert ..."): keep the two in step.
+   ============================================================ */
+.swal2-container { --line-2: #e2e8f0; }
+
+/* ============================================================
+   SweetAlert - Runya alert card (applied to every alert by runya.js)
+   ============================================================ */
+.swal2-container { backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.swal2-container.swal2-backdrop-show, .swal2-container.swal2-noanimation { background: rgba(18, 14, 58, .5) !important; }
+
+.swal2-popup.runya-alert {
+  position: relative; width: min(92vw, 31rem); padding: 2.4rem 2rem 1.6rem; overflow: hidden;
+  border: 3px solid transparent; border-radius: 1.75rem !important;
+  font-family: var(--font-body); color: var(--ink);
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(135deg, var(--pink) 0%, var(--cyan) 100%) border-box;
+  box-shadow: -14px -10px 38px -10px rgba(230, 27, 114, .38), 14px 14px 38px -10px rgba(44, 174, 226, .42);
+}
+.swal2-popup.runya-alert .swal2-icon { display: none !important; }
+
+/* title: small icon + two-tone, heavy italic */
+.swal2-popup.runya-alert .runya-alert-title {
+  margin: 0; padding: 0 1.8rem; text-align: center;
+  font-family: var(--font-display); font-style: italic; font-weight: 800; letter-spacing: -.005em;
+  font-size: clamp(1.7rem, 6.4vw, 2.3rem); line-height: 1.12; text-transform: uppercase; color: var(--navy);
+}
+.runya-alert-title .rt-row { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .6rem; }
+.runya-alert-title.is-long { font-size: clamp(1.3rem, 5vw, 1.6rem); }
+.runya-alert-title .rt-ico { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 2.3rem; height: 2.3rem; }
+.runya-alert-title .rt-ico svg, .runya-alert-title .rt-ico img { display: block; width: auto; height: 100%; }
+.runya-alert-title .rt-ico svg { width: 82%; height: 82%; }
+.runya-alert-title .rt-txt { text-align: center; }
+.runya-alert-title .rt-a { color: var(--navy); }
+.runya-alert-title .rt-b {
+  padding-right: .14em;
+  background: linear-gradient(90deg, #f42c7c 0%, var(--pink) 55%, var(--pink-deep) 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent;
+}
+
+.swal2-popup.runya-alert .runya-alert-text { margin: 1.1rem 0 0; padding: 0 .4rem; font-size: 15px; font-weight: 500; line-height: 1.65; text-align: center; color: var(--ink); }
+
+/* buttons */
+.swal2-popup.runya-alert .runya-alert-actions { margin: 1.6rem 0 0; gap: .75rem; }
+.swal2-popup.runya-alert .runya-alert-btn {
+  margin: 0; padding: .95rem 2.6rem; border: 0; border-radius: var(--r-pill); cursor: pointer; text-align: center;
+  background: linear-gradient(90deg, #f42c7c 0%, var(--pink) 50%, #c7106a 100%); color: #fff;
+  font: 700 1.02rem/1 var(--font-display); letter-spacing: .09em; text-transform: uppercase;
+  box-shadow: var(--glow-pink); transition: transform .2s, box-shadow .2s, filter .2s;
+}
+.swal2-popup.runya-alert .runya-alert-btn.swal2-confirm::after { content: ''; display: inline-block; vertical-align: -.1em; width: .55rem; height: .9rem; margin-left: .7rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 14' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5L6.5 7l-5 5.5'/%3E%3C/svg%3E") center / contain no-repeat; }
+.swal2-popup.runya-alert .runya-alert-btn:hover { transform: translateY(-1px); filter: brightness(1.06); box-shadow: 0 12px 28px -6px rgba(230, 27, 114, .5); }
+.swal2-popup.runya-alert .runya-alert-btn:active { transform: translateY(0); }
+.swal2-popup.runya-alert .runya-alert-btn:focus-visible { outline: 3px solid rgba(44, 174, 226, .55); outline-offset: 3px; }
+.swal2-popup.runya-alert .runya-alert-btn.is-ghost { background: #fff; color: var(--navy); box-shadow: inset 0 0 0 2px var(--line-2); }
+.swal2-popup.runya-alert .runya-alert-btn.is-ghost:hover { color: var(--pink); box-shadow: inset 0 0 0 2px var(--pink); filter: none; }
+
+/* footer ("No account yet? Sign up") */
+.swal2-popup.runya-alert .runya-alert-foot { justify-content: center; margin: 1.4rem 0 0; padding: 1.1rem 0 0; border-top: 1px solid var(--line); font-size: 14px; font-weight: 500; color: var(--ink); }
+.runya-alert-foot a { padding-bottom: 1px; border-bottom: 2px solid var(--pink); color: var(--cyan-deep); font-weight: 700; text-decoration: none; transition: color .2s; }
+.runya-alert-foot a:hover { color: var(--pink); }
+
+/* close (X): dark circle */
+.swal2-popup.runya-alert .runya-alert-x {
+  position: absolute; z-index: 5; top: .85rem; right: .85rem; width: 2.1rem; height: 2.1rem; margin: 0; border-radius: 50%;
+  background: var(--navy); color: #fff; font-family: var(--font-body); font-size: 1.4rem; font-weight: 400; line-height: 1;
+  transition: background .2s, transform .2s;
+}
+.swal2-popup.runya-alert .runya-alert-x:hover { background: var(--pink); color: #fff; transform: rotate(90deg); }
+.swal2-popup.runya-alert .runya-alert-x:focus-visible { outline: 3px solid rgba(44, 174, 226, .55); outline-offset: 2px; box-shadow: none; }
+
+/* auto-closing alerts: progress bar in the brand gradient */
+.swal2-popup.runya-alert .swal2-timer-progress-bar-container { height: 4px; background: transparent; }
+.runya-alert-timer { height: 4px; background: linear-gradient(90deg, var(--pink), var(--cyan)) !important; }
+
+@media (max-width: 420px) {
+  .swal2-popup.runya-alert { padding: 2.1rem 1.25rem 1.4rem; }
+  .runya-alert-btn { padding: .9rem 1.8rem; }
+}
+/* alert opened inside a modal <dialog> (e.g. the gallery upload form): cover the screen, in front of the form */
+dialog > .swal2-container { position: fixed !important; inset: 0; width: auto; z-index: 2; }
+dialog:has(> .swal2-container) > :not(.swal2-container) { filter: blur(3px); transition: filter .2s; pointer-events: none; }
+dialog > .swal2-container { backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+/* ---- built-in card (used by admin.js when SweetAlert2 is not on the page): same look as the SweetAlert one ---- */
+.rfb-overlay { --line-2: #e2e8f0; position: fixed; inset: 0; z-index: 3000; display: grid; place-items: center; padding: 1rem; background: rgba(18, 14, 58, .5); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: rfb-in .18s ease-out; }
+.rfb-open body { overflow: hidden; }
+.swal2-popup.runya-alert.rfb-card { display: block; box-sizing: border-box; max-height: 92vh; overflow: auto; background-clip: padding-box, border-box; animation: rfb-pop .22s cubic-bezier(.2, .9, .3, 1.2); }
+.rfb-card .runya-alert-title { display: block; }
+.rfb-card .runya-alert-actions { display: flex; flex-wrap: wrap; justify-content: center; }
+.rfb-card .runya-alert-btn { font-family: var(--font-display); padding: .95rem 1.6rem; font-size: .95rem; }
+.rfb-card .runya-alert-x { display: grid; place-items: center; border: 0; cursor: pointer; }
+@keyframes rfb-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rfb-pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: scale(1); } }
+/* Confirm button on top, Cancel below */
+.swal2-popup.runya-alert .runya-alert-actions { flex-direction: column; align-items: center; }
