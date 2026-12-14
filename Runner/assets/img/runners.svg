@@ -1,0 +1,105 @@
+<svg viewBox="0 0 700 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="blobClip">
+      <path d="M60,310 C60,120 220,10 400,20 C580,30 680,150 660,320 C640,490 470,600 300,590 C130,580 60,500 60,310 Z"/>
+    </clipPath>
+    <linearGradient id="jerseyGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3fcf9e"/>
+      <stop offset="1" stop-color="#1f9d78"/>
+    </linearGradient>
+    <linearGradient id="jerseyOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2fabe1"/>
+      <stop offset="1" stop-color="#ed217a"/>
+    </linearGradient>
+    <linearGradient id="jerseyBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8ff0"/>
+      <stop offset="1" stop-color="#1c4fa0"/>
+    </linearGradient>
+    <linearGradient id="skinTone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7c9a3"/>
+      <stop offset="1" stop-color="#eeb489"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#blobClip)">
+    <!-- sky -->
+    <rect x="0" y="0" width="700" height="620" fill="#eaf4fb"/>
+    <ellipse cx="150" cy="120" rx="90" ry="26" fill="#ffffff" opacity="0.8"/>
+    <ellipse cx="480" cy="90" rx="110" ry="30" fill="#ffffff" opacity="0.8"/>
+    <ellipse cx="600" cy="180" rx="70" ry="20" fill="#ffffff" opacity="0.7"/>
+
+    <!-- grass -->
+    <rect x="0" y="320" width="700" height="60" fill="#b7d99b"/>
+    <rect x="0" y="330" width="700" height="50" fill="#a4cf85"/>
+
+    <!-- track -->
+    <rect x="0" y="380" width="700" height="240" fill="#c98f7c"/>
+    <rect x="0" y="380" width="700" height="240" fill="#b97b68" opacity="0.35"/>
+    <g stroke="#ffffff" stroke-width="6" opacity="0.85">
+      <line x1="0" y1="440" x2="700" y2="440"/>
+      <line x1="0" y1="500" x2="700" y2="500"/>
+      <line x1="0" y1="560" x2="700" y2="560"/>
+    </g>
+
+    <!-- shadow -->
+    <ellipse cx="330" cy="595" rx="230" ry="18" fill="#000000" opacity="0.08"/>
+
+    <!-- RUNNER 3 (back, blue, bib 3) -->
+    <g transform="translate(470,300) scale(0.82)">
+      <ellipse cx="10" cy="330" rx="70" ry="14" fill="#000" opacity="0.06"/>
+      <path d="M0,60 Q-10,140 20,200 L35,200 Q30,140 45,80 Z" fill="url(#jerseyBlue)"/>
+      <path d="M20,190 L60,300 L75,300 L45,185 Z" fill="url(#skinTone)"/>
+      <path d="M45,300 L85,300 L90,320 L40,320 Z" fill="#1a1a2e"/>
+      <path d="M-15,190 L-55,270 L-40,280 L5,195 Z" fill="url(#skinTone)"/>
+      <path d="M-55,265 L-25,285 L-45,300 L-70,285 Z" fill="#1a1a2e"/>
+      <rect x="-15" y="45" width="55" height="70" rx="20" fill="url(#jerseyBlue)"/>
+      <rect x="0" y="95" width="45" height="35" rx="10" fill="#111827"/>
+      <path d="M12,95 h20 l6,20 -8,8 h-24 l-6,-8 z" fill="#0d1424"/>
+      <text x="20" y="118" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#fff" text-anchor="middle">3</text>
+      <path d="M35,55 L80,15 L88,28 L48,68 Z" fill="url(#skinTone)"/>
+      <path d="M-10,55 L10,10 L22,16 L4,62 Z" fill="url(#skinTone)"/>
+      <circle cx="18" cy="20" r="24" fill="url(#skinTone)"/>
+      <path d="M-4,4 Q18,-16 40,4 Q42,-2 30,-8 Q10,-18 -6,-2 Z" fill="#1f1f1f"/>
+      <path d="M-6,4 Q-20,10 -16,34 Q-24,32 -22,16 Q-20,-2 -6,4Z" fill="#1f1f1f"/>
+    </g>
+
+    <!-- RUNNER 2 (middle, orange, bib 7) -->
+    <g transform="translate(290,255) scale(1.0)">
+      <ellipse cx="10" cy="330" rx="85" ry="16" fill="#000" opacity="0.08"/>
+      <path d="M0,60 Q-15,150 20,215 L38,215 Q30,150 48,85 Z" fill="url(#jerseyOrange)"/>
+      <path d="M22,205 L68,325 L86,325 L50,198 Z" fill="url(#skinTone)"/>
+      <path d="M50,325 L96,325 L102,347 L46,347 Z" fill="#1a1a2e"/>
+      <path d="M-18,205 L-62,295 L-45,306 L6,210 Z" fill="url(#skinTone)"/>
+      <path d="M-62,290 L-28,312 L-50,328 L-80,310 Z" fill="#1a1a2e"/>
+      <rect x="-18" y="48" width="62" height="76" rx="22" fill="url(#jerseyOrange)"/>
+      <rect x="0" y="102" width="50" height="38" rx="10" fill="#111827"/>
+      <path d="M14,102 h22 l7,22 -9,9 h-27 l-7,-9 z" fill="#0d1424"/>
+      <text x="22" y="128" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#fff" text-anchor="middle">7</text>
+      <path d="M40,58 L92,14 L101,29 L54,74 Z" fill="url(#skinTone)"/>
+      <path d="M-12,58 L10,8 L24,15 L2,68 Z" fill="url(#skinTone)"/>
+      <circle cx="20" cy="20" r="27" fill="url(#skinTone)"/>
+      <path d="M-6,2 Q20,-20 46,2 Q48,-6 34,-12 Q10,-22 -8,-4 Z" fill="#1f1f1f"/>
+      <path d="M-8,2 Q-24,10 -18,38 Q-28,36 -26,16 Q-22,-4 -8,2Z" fill="#1f1f1f"/>
+    </g>
+
+    <!-- RUNNER 1 (front, green, bib 5) -->
+    <g transform="translate(95,285) scale(1.05)">
+      <ellipse cx="10" cy="330" rx="90" ry="17" fill="#000" opacity="0.09"/>
+      <path d="M0,60 Q-16,155 22,222 L40,222 Q32,155 50,88 Z" fill="url(#jerseyGreen)"/>
+      <path d="M24,212 L72,338 L90,338 L52,205 Z" fill="url(#skinTone)"/>
+      <path d="M52,338 L100,338 L106,361 L48,361 Z" fill="#1a1a2e"/>
+      <path d="M-19,212 L-66,306 L-48,318 L7,217 Z" fill="url(#skinTone)"/>
+      <path d="M-66,300 L-30,323 L-53,340 L-84,320 Z" fill="#1a1a2e"/>
+      <rect x="-19" y="50" width="65" height="80" rx="23" fill="url(#jerseyGreen)"/>
+      <rect x="0" y="107" width="52" height="40" rx="10" fill="#111827"/>
+      <path d="M15,107 h23 l7,23 -9,9 h-28 l-7,-9 z" fill="#0d1424"/>
+      <text x="23" y="134" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#fff" text-anchor="middle">5</text>
+      <path d="M42,60 L97,14 L107,30 L57,77 Z" fill="url(#skinTone)"/>
+      <path d="M-13,60 L10,8 L25,16 L2,71 Z" fill="url(#skinTone)"/>
+      <circle cx="21,22" r="28" fill="url(#skinTone)"/>
+      <circle cx="21" cy="22" r="28" fill="url(#skinTone)"/>
+      <path d="M-7,2 Q21,-22 49,2 Q51,-7 36,-13 Q10,-24 -9,-5 Z" fill="#1f1f1f"/>
+      <path d="M-9,2 Q-26,11 -19,41 Q-30,39 -28,17 Q-24,-4 -9,2Z" fill="#1f1f1f"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+/* Runya - event calendar */
+.cal-head { padding-top: 3rem; }
+.cal-wrap { padding-top: 2rem; }
+
+.cal-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-bottom: 1.25rem; border-bottom: 1px solid #f1f2f9; }
+.cal-search { display: flex; align-items: center; gap: .6rem; flex: 1 1 280px; max-width: 420px; padding: .7rem 1.1rem; background: var(--ice); border: 1px solid var(--line); border-radius: var(--r-pill); color: #94a3b8; }
+.cal-search:focus-within { border-color: var(--cyan); background: #fff; }
+.cal-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px; font-weight: 500; color: var(--ink); }
+.cal-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+
+.cal-stepper { display: inline-flex; align-items: center; gap: .25rem; }
+.cal-stepper .icon-btn { width: 36px; height: 36px; background: #eef1f9; }
+.month-form { display: inline-block; }
+.month-picker { position: relative; display: inline-flex; align-items: center; gap: .5rem; cursor: pointer; padding: .45rem 1rem; border: 1.5px dashed #cbd5e1; border-radius: .6rem; font-family: var(--font-display); font-weight: 800; font-size: 15px; background: #fff; }
+.month-picker:hover { border-color: var(--pink); }
+.month-picker .ms { color: var(--pink); font-size: 18px; }
+.month-picker input[type=date] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+
+.cal-range { margin: 1.25rem 0 1rem; display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; font-family: var(--font-display); font-weight: 700; color: #334155; }
+.cal-count { font-size: 12px; font-weight: 700; color: var(--pink); background: var(--pink-soft); padding: .2rem .7rem; border-radius: var(--r-pill); }
+
+/* ---- event cards (same look as the home page; .event-card styles live in runya.css) ---- */
+.cal-cards[hidden] { display: none; }
+.cal-cards .event-card[style*="display: none"] { display: none !important; }
+
+@media (max-width: 1100px) {
+  .cal-controls { width: 100%; }
+}
+@media (max-width: 900px) {
+  .cal-search { max-width: none; }
+}
+@media (max-width: 560px) {
+  .segmented a { padding-inline: .8rem; }
+}
+
+/* runs with a date still to be announced */
+.tba-panel { margin-top: 2rem; padding: 1.25rem 1.5rem; border-radius: 1.25rem; background: #f4f6fc; border: 1px dashed #b8c2e0; }
+.tba-panel h2 { margin: 0 0 .75rem; font-size: 1.05rem; display: flex; align-items: center; gap: .5rem; }
+.tba-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .75rem 0; border-top: 1px solid #e2e6f3; text-decoration: none; color: inherit; }
+.tba-item small { display: block; color: #64748b; margin-top: .15rem; }
+.tba-item em { font-style: normal; font-weight: 800; color: #b60057; white-space: nowrap; }
